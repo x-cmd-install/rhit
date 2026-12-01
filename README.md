@@ -14,14 +14,14 @@ x install rhit
 
 ## Code insight
 
-Total: **4,503** lines of code across **59** files in the top 5 languages.
+Total: **5,016** lines of code across **64** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 3,549 | 43 | 262 | 47 |
+| Rust | 4,061 | 45 | 300 | 52 |
 | Css | 716 | 11 | 37 | 1 |
 | Svg | 101 | 1 | 1 | 6 |
-| Toml | 82 | 25 | 13 | 2 |
+| Toml | 83 | 25 | 13 | 2 |
 | Sh | 55 | 20 | 14 | 3 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **4,503** lines of code across **59** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.0.4` (2025-12-04)
-- **Last commit**: 2026-01-19
+- **Last commit**: 2026-11-30
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 1,007 · **Forks**: 62 · **Open issues**: 23 · **Contributors**: 6
+- **Stars**: 1,007 · **Forks**: 62 · **Open issues**: 23 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 10 · **Open PRs**: 1 · **Closed issues**: 17 · **Open issues**: 6 · **Commits**: 141
+- **Releases**: 12 · **Merged PRs**: 10 · **Open PRs**: 1 · **Closed issues**: 17 · **Open issues**: 6 · **Commits**: 160
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 0 | 0 | 1 | 0 | 1 | 4 |
-| last720d | 2024-12-10 | 1 | 0 | 1 | 1 | 1 | 9 |
+| 30d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 19 |
+| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 19 |
+| 90d | 2026-09-02 | 0 | 0 | 1 | 0 | 0 | 19 |
+| last180d | 2026-06-04 | 0 | 0 | 1 | 0 | 0 | 19 |
+| 360d | 2025-12-06 | 0 | 0 | 1 | 0 | 1 | 23 |
+| last720d | 2024-12-11 | 1 | 0 | 1 | 1 | 1 | 28 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for rhit lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:04:40Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:34:39Z._
