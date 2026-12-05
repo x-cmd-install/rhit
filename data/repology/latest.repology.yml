@@ -1,3 +1,27 @@
+- repo: crux_38
+  subrepo: contrib
+  srcname: rhit
+  visiblename: rhit
+  version: 2.1.0
+  origversion: null
+  status: newest
+  summary: A nginx log explorer
+  maintainers:
+    - tbier@posteo.de
+- repo: homebrew
+  srcname: rhit
+  visiblename: rhit
+  version: 2.1.0
+  origversion: null
+  status: newest
+  summary: Nginx log explorer
+- repo: homebrew
+  srcname: rhit
+  visiblename: rhit
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Nginx log explorer
 - repo: arch
   subrepo: extra
   srcname: rhit
@@ -5,7 +29,7 @@
   visiblename: rhit
   version: 2.0.4
   origversion: 2.0.4-2
-  status: newest
+  status: outdated
   summary: A nginx log explorer
   licenses:
     - MIT
@@ -19,37 +43,13 @@
   summary: A nginx log explorer
   maintainers:
     - tbier@posteo.de
-- repo: crux_38
-  subrepo: contrib
-  srcname: rhit
-  visiblename: rhit
-  version: 2.0.4
-  origversion: null
-  status: newest
-  summary: A nginx log explorer
-  maintainers:
-    - tbier@posteo.de
-- repo: homebrew
-  srcname: rhit
-  visiblename: rhit
-  version: 2.0.4
-  origversion: null
-  status: newest
-  summary: Nginx log explorer
-- repo: homebrew
-  srcname: rhit
-  visiblename: rhit
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Nginx log explorer
 - repo: macports
   srcname: sysutils/rhit
   binname: rhit
   visiblename: rhit
   version: 2.0.4
   origversion: null
-  status: newest
+  status: outdated
   summary: A nginx log explorer
   maintainers:
     - herbygillot@github
@@ -64,7 +64,7 @@
   visiblename: rhit
   version: 2.0.4
   origversion: 2.0.4-2
-  status: newest
+  status: outdated
   summary: A nginx log explorer
   licenses:
     - MIT
@@ -75,7 +75,7 @@
   visiblename: rhit
   version: 2.0.4
   origversion: 2.0.4-2
-  status: newest
+  status: outdated
   summary: A nginx log explorer
   licenses:
     - MIT
@@ -86,18 +86,7 @@
   visiblename: rhit
   version: 2.0.4
   origversion: 2.0.4-2
-  status: newest
-  summary: A nginx log explorer
-  licenses:
-    - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: rhit
-  binname: rhit
-  visiblename: rhit
-  version: 2.0.4
-  origversion: 2.0.4-2
-  status: newest
+  status: outdated
   summary: A nginx log explorer
   licenses:
     - MIT
@@ -125,7 +114,7 @@
   visiblename: rhit
   version: 2.0.4
   origversion: 2.0.4-1
-  status: newest
+  status: outdated
   summary: A nginx log explorer
   maintainers:
     - a.proklov@rosa.ru

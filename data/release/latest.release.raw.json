@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/Canop/rhit/releases/267437321",
-  "assets_url": "https://api.github.com/repos/Canop/rhit/releases/267437321/assets",
-  "upload_url": "https://uploads.github.com/repos/Canop/rhit/releases/267437321/assets{?name,label}",
-  "html_url": "https://github.com/Canop/rhit/releases/tag/v2.0.4",
-  "id": 267437321,
+  "url": "https://api.github.com/repos/Canop/rhit/releases/469486101",
+  "assets_url": "https://api.github.com/repos/Canop/rhit/releases/469486101/assets",
+  "upload_url": "https://uploads.github.com/repos/Canop/rhit/releases/469486101/assets{?name,label}",
+  "html_url": "https://github.com/Canop/rhit/releases/tag/v2.1.0",
+  "id": 469486101,
   "author": {
     "login": "Canop",
     "id": 617006,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOE8EVi84P8MUJ",
-  "tag_name": "v2.0.4",
+  "node_id": "RE_kwDOE8EVi84b-8oV",
+  "tag_name": "v2.1.0",
   "target_commitish": "main",
-  "name": "rhit v2.0.4",
+  "name": "rhit v2.1.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2025-12-04T13:23:00Z",
-  "updated_at": "2025-12-04T13:42:00Z",
-  "published_at": "2025-12-04T13:42:00Z",
+  "created_at": "2026-12-04T17:14:36Z",
+  "updated_at": "2026-12-04T17:24:38Z",
+  "published_at": "2026-12-04T17:24:38Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/Canop/rhit/releases/assets/324325283",
-      "id": 324325283,
-      "node_id": "RA_kwDOE8EVi84TVM-j",
-      "name": "rhit_2.0.4.zip",
+      "url": "https://api.github.com/repos/Canop/rhit/releases/assets/833195526",
+      "id": 833195526,
+      "node_id": "RA_kwDOE8EVi84xqY4G",
+      "name": "rhit_2.1.0.zip",
       "label": null,
       "uploader": {
         "login": "Canop",
@@ -65,15 +65,16 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 8677962,
-      "digest": "sha256:e8cbf53fbfcf088cfe720055ae79fd78f5dfffa7b878ae7de5907f463c2c9081",
-      "download_count": 334,
-      "created_at": "2025-12-04T13:41:55Z",
-      "updated_at": "2025-12-04T13:41:57Z",
-      "browser_download_url": "https://github.com/Canop/rhit/releases/download/v2.0.4/rhit_2.0.4.zip"
+      "size": 8333864,
+      "digest": "sha256:1c4ef185c964504c904c4d1499f3fbc2098b80b3b81c574c05d2b2de1141d076",
+      "download_count": 13,
+      "created_at": "2026-12-04T17:24:33Z",
+      "updated_at": "2026-12-04T17:24:35Z",
+      "browser_download_url": "https://github.com/Canop/rhit/releases/download/v2.1.0/rhit_2.1.0.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/Canop/rhit/tarball/v2.0.4",
-  "zipball_url": "https://api.github.com/repos/Canop/rhit/zipball/v2.0.4",
-  "body": "- fix rhit not compiling anymore without `--locked` - Fix #34\r\n"
+  "tarball_url": "https://api.github.com/repos/Canop/rhit/tarball/v2.1.0",
+  "zipball_url": "https://api.github.com/repos/Canop/rhit/zipball/v2.1.0",
+  "body": "- user agents table, with `-f ua` - Fix #15 - Thanks @Joshix-1\r\n- user agent filter, with `--user-agent` or `-u`\r\n- user agent in CSV and JSON exports\r\n- referer filters don't match hits without referer anymore, use `-r '!.'` to select those hits\r\n- unrecognized names in `--fields` are now errors\r\n- fix dates appearing several times when log files overlap, eg with one log per vhost\r\n- much lower memory usage and faster loading\r\n- MSRV changed from 1.60 to 1.85\r\n",
+  "mentions_count": 1
 }
