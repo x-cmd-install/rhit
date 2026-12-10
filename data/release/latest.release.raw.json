@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8333864,
       "digest": "sha256:1c4ef185c964504c904c4d1499f3fbc2098b80b3b81c574c05d2b2de1141d076",
-      "download_count": 29,
+      "download_count": 33,
       "created_at": "2026-12-04T17:24:33Z",
       "updated_at": "2026-12-04T17:24:35Z",
       "browser_download_url": "https://github.com/Canop/rhit/releases/download/v2.1.0/rhit_2.1.0.zip"
